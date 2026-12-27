@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Субтикс: Сердце Зимы</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="menu.css">
+</head>
+<body>
+<canvas id="c" width="540" height="960" aria-label="Игровое поле"></canvas>
+<div id="hud" hidden><button id="pb">❚❚</button><button id="wb">Снежок</button></div>
+<div id="ui"><p id="boot" style="text-align:center">Загрузка… Если эта надпись не исчезает, откройте игру по ссылке в браузере Chrome.</p></div>
+<script>window.onerror=function(m,s,l){var u=document.getElementById('ui');u.hidden=false;var p=document.createElement('p');p.textContent='Ошибка: '+m+' (строка '+l+')';u.appendChild(p)};</script>
+<script src="config.js"></script>
+<script src="story.js"></script>
+<script src="characters.js"></script>
+<script src="game.js"></script>
+<script src="design.js"></script>
+<script src="menu.js"></script>
+</body>
+</html>
